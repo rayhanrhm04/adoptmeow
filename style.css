@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+body { 
+    font-family: 'Quicksand', sans-serif; 
+    margin: 0; 
+    padding: 0; 
+}
+
+#map { 
+    position: absolute; 
+    top: 0; 
+    bottom: 0; 
+    width: 100%; 
+    z-index: 0; 
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.marker-pin { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    cursor: pointer; 
+}
+
+/* .layer-btn {
+    @apply glass-card px-4 py-2 rounded-xl text-xs font-bold text-slate-700 transition-all flex items-center gap-2 border-2 border-transparent shadow-md active:scale-95;
+} */
+
+.maplibregl-popup-content { 
+    border-radius: 20px; 
+    padding: 0; 
+    overflow: hidden; 
+    border: none; 
+}
+
+/* Tambahkan ke style.css */
+#directory-body tr {
+    @apply border-b border-slate-50 transition-colors hover:bg-slate-50/50;
+}
+
+.btn-fly {
+    @apply bg-slate-100 hover:bg-orange-500 hover:text-white text-slate-600 px-2 py-1 rounded-lg font-bold transition-all active:scale-95;
+}
+
+/* Custom Scrollbar untuk tabel */
+#directory-body::-webkit-scrollbar {
+    width: 4px;
+}
